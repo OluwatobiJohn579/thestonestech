@@ -1,0 +1,78 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="The Stones Tech - Technology, Media, and Creative Solutions" />
+    <title>The Stones Tech</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+        }
+        header {
+            background-color: #0d47a1;
+            padding: 2rem 1rem;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+        }
+        section {
+            padding: 2rem 1rem;
+            max-width: 900px;
+            margin: auto;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #0d47a1;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 1rem;
+        }
+        footer {
+            background-color: #111;
+            padding: 1rem;
+            font-size: 0.9rem;
+        }
+        footer a {
+            color: #0d47a1;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>The Stones Tech</h1>
+        <p>Innovative Technology & Media Solutions</p>
+    </header>
+
+    <section>
+        <h2>About Us</h2>
+        <p>We specialize in technology, media, and creative solutions — from smart home automation, solar energy systems, and CCTV installations to graphic design, video editing, and photography. Our mission is to fuse human creativity with cutting-edge innovation to deliver results that inspire and perform.</p>
+
+        <a href="https://wa.me/2349012345678" class="btn">Chat with Us on WhatsApp</a>
+    </section>
+
+    <section>
+        <h2>Contact Us</h2>
+        <p><strong>Phone:</strong> +234 901 234 5678</p>
+        <p><strong>Email:</strong> contact@thestonestech.com</p>
+        <p><strong>Location:</strong> Lagos, Nigeria</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 The Stones Tech. All rights reserved. | <a href="mailto:contact@thestonestech.com">Email Us</a></p>
+    </footer>
+</body>
+</html>
+'add landing page'
+''
